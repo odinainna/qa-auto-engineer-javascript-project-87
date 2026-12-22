@@ -1,5 +1,5 @@
 {
-  "name": "qa-auto-engineer-javascript-project-87",
+  "name": "@hexlet/code",
   "version": "1.0.0",
   "description": "Утилита сравнения двух файлов конфигурации (JSON/YAML)",
   "main": "src/index.js",
@@ -25,5 +25,6 @@
     "eslint": "^10.17.0",
     "prettier": "^3.10.3",
     "vitest": "^5.1.2"
-  }
+  },
+  "private": "true"
 }
