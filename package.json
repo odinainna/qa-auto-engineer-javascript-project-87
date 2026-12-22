@@ -1,0 +1,29 @@
+{
+  "name": "qa-auto-engineer-javascript-project-87",
+  "version": "1.0.0",
+  "description": "Утилита сравнения двух файлов конфигурации (JSON/YAML)",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/odinainna/qa-auto-engineer-javascript-project-87.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/odinainna/qa-auto-engineer-javascript-project-87/issues"
+  },
+  "homepage": "https://github.com/odinainna/qa-auto-engineer-javascript-project-87#readme",
+  "type": "module",
+  "bin": {
+    "gendiff": "bin/gendiff.js"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "vitest": "^5.1.2"
+  }
+}
