@@ -36,3 +36,7 @@ cd qa-auto-engineer-javascript-project-87
 ## О Хекслете
 
 [Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
+
+## Демонстрация
+
+[![asciicast](https://asciinema.org/a/V1YVfOPGIrFfhhsV.svg)](https://asciinema.org/a/V1YVfOPGIrFfhhsV)
