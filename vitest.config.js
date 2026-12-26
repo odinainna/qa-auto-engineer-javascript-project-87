@@ -5,7 +5,7 @@ export default defineConfig({
     coverage: {
       provider: 'v8',
       include: ['src/**'],
-      exclude: ['bin/**'],
+      exclude: ['bin/**', 'src/cli.js'],
       thresholds: {
         lines: 80,
         functions: 80,

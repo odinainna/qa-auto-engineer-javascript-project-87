@@ -12,3 +12,14 @@ test('genDiff flat json', () => {
   const actual = genDiff(getFixturePath('file1.json'), getFixturePath('file2.json'));
   expect(actual).toBe(expected);
 });
+test('genDiff throws on unsupported extension', () => {
+  expect(() => genDiff(getFixturePath('file.txt'), getFixturePath('file1.json'))).toThrow(
+    'Unsupported file format: .txt',
+  );
+});
+
+test('genDiff throws on file without extension', () => {
+  expect(() => genDiff(getFixturePath('noext'), getFixturePath('file1.json'))).toThrow(
+    'Unsupported file format',
+  );
+});
