@@ -1,3 +1,5 @@
+[![Node CI](https://github.com/odinainna/qa-auto-engineer-javascript-project-87/actions/workflows/nodejs.yml/badge.svg)](https://github.com/odinainna/qa-auto-engineer-javascript-project-87/actions/workflows/nodejs.yml)
+
 # Вычислитель отличий (QA JS)
 
 [![hexlet-check](https://github.com/odinainna/qa-auto-engineer-javascript-project-87/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/odinainna/qa-auto-engineer-javascript-project-87/actions)
