@@ -1,15 +1,16 @@
-import path from 'node:path'
+import { load } from 'js-yaml'
 
 const parsers = {
   '.json': JSON.parse,
+  '.yml': load,
+  '.yaml': load,
 }
 
-const parse = (content, filepath) => {
-  const extension = path.extname(filepath).toLowerCase()
-  const parser = parsers[extension]
+const parse = (content, extension) => {
+  const parser = parsers[extension.toLowerCase()]
 
   if (!parser) {
-    throw new Error(`Unsupported file format: ${extension || filepath}`)
+    throw new Error(`Unsupported file format: ${extension || 'unknown'}`)
   }
 
   return parser(content)

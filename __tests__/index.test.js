@@ -23,3 +23,27 @@ test('genDiff throws on file without extension', () => {
     'Unsupported file format',
   );
 });
+
+test('genDiff flat yaml', () => {
+  const expected = fs.readFileSync(getFixturePath('expected.txt'), 'utf-8').trim()
+  const actual = genDiff(getFixturePath('file1.yml'), getFixturePath('file2.yml'))
+  expect(actual).toBe(expected)
+})
+
+test('genDiff json and yaml together', () => {
+  const expected = fs.readFileSync(getFixturePath('expected.txt'), 'utf-8').trim()
+  const actual = genDiff(getFixturePath('file1.json'), getFixturePath('file2.yml'))
+  expect(actual).toBe(expected)
+})
+
+test('genDiff with explicit stylish format', () => {
+  const expected = fs.readFileSync(getFixturePath('expected.txt'), 'utf-8').trim()
+  const actual = genDiff(getFixturePath('file1.json'), getFixturePath('file2.json'), 'stylish')
+  expect(actual).toBe(expected)
+})
+
+test('genDiff throws on unknown output format', () => {
+  expect(() => genDiff(getFixturePath('file1.json'), getFixturePath('file2.json'), 'unknown')).toThrow(
+    'Unknown format',
+  )
+})
