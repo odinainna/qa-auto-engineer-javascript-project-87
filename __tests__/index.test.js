@@ -47,3 +47,15 @@ test('genDiff throws on unknown output format', () => {
     'Unknown format',
   )
 })
+
+const readFixture = (name) => fs.readFileSync(getFixturePath(name), 'utf-8').trim()
+
+test.each(['json', 'yml'])('genDiff plain format for %s', (ext) => {
+  const actual = genDiff(getFixturePath(`file1.${ext}`), getFixturePath(`file2.${ext}`), 'plain')
+  expect(actual).toBe(readFixture('expected_plain.txt'))
+})
+
+test.each(['json', 'yml'])('genDiff plain format values for %s', (ext) => {
+  const actual = genDiff(getFixturePath(`plain1.${ext}`), getFixturePath(`plain2.${ext}`), 'plain')
+  expect(actual).toBe(readFixture('expected_plain_values.txt'))
+})

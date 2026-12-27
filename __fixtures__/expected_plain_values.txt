@@ -1,0 +1,6 @@
+Property 'follow' was removed
+Property 'host' was updated. From 'hexlet.io' to 'google.com'
+Property 'name' was added with value: 'gendiff'
+Property 'nothing' was updated. From null to true
+Property 'timeout' was updated. From 50 to 20
+Property 'verbose' was added with value: true

@@ -1,5 +1,9 @@
 [![Node CI](https://github.com/odinainna/qa-auto-engineer-javascript-project-87/actions/workflows/nodejs.yml/badge.svg)](https://github.com/odinainna/qa-auto-engineer-javascript-project-87/actions/workflows/nodejs.yml)
 
+## Демонстрация формата plain
+
+[![asciicast](https://asciinema.org/a/mNijGS7omfhJuLnV.svg)](https://asciinema.org/a/mNijGS7omfhJuLnV)
+
 ## Демонстрация
 
 [![asciicast](https://asciinema.org/a/o9JASQMg4Td8hSza.svg)](https://asciinema.org/a/o9JASQMg4Td8hSza)

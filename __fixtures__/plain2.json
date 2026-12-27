@@ -1,0 +1,7 @@
+{
+  "host": "google.com",
+  "name": "gendiff",
+  "nothing": true,
+  "timeout": 20,
+  "verbose": true
+}
