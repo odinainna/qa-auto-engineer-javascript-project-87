@@ -59,3 +59,18 @@ test.each(['json', 'yml'])('genDiff plain format values for %s', (ext) => {
   const actual = genDiff(getFixturePath(`plain1.${ext}`), getFixturePath(`plain2.${ext}`), 'plain')
   expect(actual).toBe(readFixture('expected_plain_values.txt'))
 })
+
+test.each(['json', 'yml'])('genDiff json format for %s input', (ext) => {
+  const actual = genDiff(getFixturePath(`file1.${ext}`), getFixturePath(`file2.${ext}`), 'json')
+  expect(JSON.parse(actual)).toEqual(JSON.parse(readFixture('expected_json.json')))
+})
+
+test.each(['json', 'yml'])('genDiff default format is stylish for %s input', (ext) => {
+  const actual = genDiff(getFixturePath(`file1.${ext}`), getFixturePath(`file2.${ext}`))
+  expect(actual).toBe(readFixture('expected.txt'))
+})
+
+test.each(['json', 'yml'])('genDiff explicit stylish format for %s input', (ext) => {
+  const actual = genDiff(getFixturePath(`file1.${ext}`), getFixturePath(`file2.${ext}`), 'stylish')
+  expect(actual).toBe(readFixture('expected.txt'))
+})

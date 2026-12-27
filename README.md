@@ -2,7 +2,7 @@
 
 ## Демонстрация формата plain
 
-[![asciicast](https://asciinema.org/a/mNijGS7omfhJuLnV.svg)](https://asciinema.org/a/mNijGS7omfhJuLnV)
+[![asciicast](https://asciinema.org/a/Quu9Fm1ql4XxjVPC.svg)](https://asciinema.org/a/Quu9Fm1ql4XxjVPC)
 
 ## Демонстрация
 
